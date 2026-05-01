@@ -1,0 +1,55 @@
+/*
+Theme Name: TVBR Jobs
+Theme URI: https://temosvagasbr.local
+Author: TVBR
+Version: 1.0.0
+Description: Tema de vagas com visual inspirado na marca TemosVagasBR.
+*/
+
+:root {
+  --tvbr-blue: #0b2f77;
+  --tvbr-green: #37c715;
+  --tvbr-light: #f4f7fb;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: var(--tvbr-light);
+  color: #1f2937;
+}
+.site-header, .site-footer {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+}
+.logo {
+  font-size: 42px;
+  font-weight: 800;
+}
+.logo .blue { color: var(--tvbr-blue); }
+.logo .green { color: var(--tvbr-green); }
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+}
+.job-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 10px 24px rgba(0,0,0,.08);
+}
+.apply-btn {
+  display: inline-block;
+  margin-top: 12px;
+  background: linear-gradient(90deg, var(--tvbr-blue), var(--tvbr-green));
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
